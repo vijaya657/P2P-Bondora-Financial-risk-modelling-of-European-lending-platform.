@@ -1,0 +1,17 @@
+{
+  "BidsPortfolioManager": 1,
+  "NewCreditCustomer": 1,
+  "VerificationType": 2,
+  "Amount": 1200,
+  "LoanDuration": 12,
+  "MonthlyPayment": 110,
+  "IncomeTotal": 2000,
+  "LiabilitiesTotal": 500,
+  "MonthlyPaymentDay": 15,
+  "CreditScoreEsMicroL": 650,
+  "NoOfPreviousLoansBeforeLoan": 1,
+  "AmountOfPreviousLoansBeforeLoan": 500,
+  "PreviousRepaymentsBeforeLoan": 400,
+  "Country_ES": 0,
+  "Country_FI": 1
+}
